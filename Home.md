@@ -10,3 +10,6 @@ that
 ![DDD 06](root/img/DDD_05.png "")
 ![DDD 07](root/img/DDD_06.png "")
 
+### Resources
+
+ * [\[Eric Evans\] - Domain-Driven Design: Tacking Complexity In the Heart of Software](http://dl.acm.org/citation.cfm?id=861502)
