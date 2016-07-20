@@ -1,1 +1,4 @@
-Welcome to the ek wiki!
+# Explicit Knowledge Wiki
+
+
+[[Functor]]
