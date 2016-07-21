@@ -2,8 +2,7 @@
 
 ### Definition
 
-![DDD 04](img/DDD_08.png "")
-
+![DDD Definition](img/DDD_08.png "Definition")
 
 ### Resources
 
