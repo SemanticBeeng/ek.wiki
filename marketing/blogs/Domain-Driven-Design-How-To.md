@@ -27,14 +27,20 @@ A few finer points
 
 ### How much
 
-The points above were meant to convince the reader that this approach is of critical importance.
+The points above were meant to convince that DDD is of critical importance for the success of complex software projects.
 
-If you are still not convinced this can make or break the project then please listen to Eric Evans himself.
+If that failed then please listen to Eric Evans himself.
 
 ![DDD Contracts](img/DDD_09.png)
 
-The "virtuous cycle" Eric is talking about means 
-  * communication happens at high bandwidth: no longer cryptic exchanges between business and technology people; almost no meetings, etc
+The "virtuous cycle" Eric is talking about means
+ 
+  * Communication happens at high bandwidth: 
+    * No longer the need to continuously pay the price of translating between business and technology languages
+    * Knowledge exchanges happen in smaller increments, with almost no loss and are highly contextual - as opposed to documents or emails - which increases their value many fold. 
+    * Almost no meetings
+    * When the project ends the organization is left with perennial knowledge which reduces the chances for [The Big Rewrite!](http://chadfowler.com/2006/12/27/the-big-rewrite.html) 
+    
   * design in code tells the story of the business domain, from the UI and across all the layers of distributed applications.
   * efforts scale predictably  
 
