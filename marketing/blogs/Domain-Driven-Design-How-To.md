@@ -1,4 +1,6 @@
-### Domain Driven Design : WHy, How and ... How Much? 
+## Domain Driven Design : Why, How and ... How Much? 
+
+### Why 
 
 At the foundation of this approach is the [[ubiquitous language]], a vocabulary and specific semantics commonly used in the business domain under work and/or the organization. Stakeholders use it to express concepts, rules, requirements, analyses, etc. 
 
@@ -23,9 +25,21 @@ A few finer points
 > "Domain objects should be free of presentation logic"
 > "Application controllers must only reference services, domain objects, business rules and exceptions"
 
+### How much
+
+The points above were meant to convince the reader that this approach is of critical importance.
+
 If you are still not convinced this can make or break the project then please listen to Eric Evans himself.
 
 ![DDD Contracts](img/DDD_09.png)
+
+The "virtuous cycle" Eric is talking about means 
+  * communication happens at high bandwidth: no longer cryptic exchanges between business and technology people; almost no meetings, etc
+  * design in code tells the story of the business domain, from the UI and across all the layers of distributed applications.
+  * efforts scale predictably  
+
+### How 
+
 
 ### Tags
  * [[blogpost]] 

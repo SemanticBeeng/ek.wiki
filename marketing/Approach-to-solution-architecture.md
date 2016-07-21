@@ -16,7 +16,7 @@ To work smoothly with business stakeholders, the project team must
  * establish high bandwidth communication
  * express the domain design in code in terms of of this language 
 
-Read more [[Domain-Driven-Design-HowTo]]
+Read more [[Domain Driven Design How To]]
 
 ### Tags
  * [[webpage]]
