@@ -25,7 +25,7 @@ A few finer points
 > "Domain objects should be free of presentation logic"
 > "Application controllers must only reference services, domain objects, business rules and exceptions"
 
-### How much
+### How much and the benefits
 
 The points above were meant to convince that DDD is of critical importance for the success of complex software projects.
 
@@ -39,13 +39,30 @@ The "virtuous cycle" Eric is talking about means
     * No longer the need to continuously pay the price of translating between business and technology languages
     * Knowledge exchanges happen in smaller increments, with almost no loss and are highly contextual - as opposed to documents or emails - which increases their value many fold. 
     * Almost no meetings
-    * When the project ends the organization is left with perennial knowledge which reduces the chances for [The Big Rewrite!](http://chadfowler.com/2006/12/27/the-big-rewrite.html) 
+    * When the project ends, the organization is left with perennial knowledge which reduces the chances for ["The Big Rewrite!"](http://chadfowler.com/2006/12/27/the-big-rewrite.html) 
     
   * design in code tells the story of the business domain, from the UI and across all the layers of distributed applications.
   * efforts scale predictably  
 
 ### How 
 
+In most complex projects we use professional wikis to capture structured project/product knowledge.
+We setup the wiki from the start and practice the language as it evolves. 
+
+The vocabulary thus practiced electronically forms a conceptual web which weaves together:
+ 
+ * requirements (documents, screens, specs, use cases, test cases)
+ * business processes & rules
+ * plans
+ * meeting notes
+ * code (designs, APIs, service definitions, etc).
+ * data (dictionaries, schemas, glossaries)
+
+and, of course, people. 
+
+*Note*: Of particularly high value for big data analytics projects is proper [[big data governance]] practice and putting the domain vocabulary at the basis of all work makes data governance possible. 
+ 
+Another key practice is the use of [[literate programming]] to combine domain knowledge and code.
 
 ### Tags
  * [[blogpost]] 
