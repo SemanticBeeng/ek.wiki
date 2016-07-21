@@ -2,7 +2,7 @@
 
 We lean on a few core pillars.
 
-Below is a brief outline and mentions of rationale and implications for the bottom line of the project and risks that can threaten the very success.
+Below is a brief outline, rationale and implications for the bottom line of the project and risks that can threaten the very success.
 
 A thorough introduction, necessary for the unfamiliar reader, can be provided upon demand. 
 
@@ -12,10 +12,30 @@ At the foundation of this approach is the [[ubiquitous language]], a vocabulary 
 
 To work smoothly with business stakeholders, the project team must
 
- * be fluent in the [[ubiquitous language]] 
+ * be fluent in the specific [[ubiquitous language]] 
  * establish high bandwidth communication
  * express the domain design in code in terms of of this language 
 
 Sure, this is about the names of the variables but that is the superficial perspective.
 
-We 
+A few finer points
+
+1. For a regular enterprise "Customer" may have different meanings in different groups. For the Accouting department it is someone who pays biils. For the Marketing Department it is someone who satisfies the market criteria to be interested in a product the firm advertises.  
+
+2. For a data science project the [[Customer Lifetime Value Analysis]] term implies a number of concepts which form the [[ubiquitous language]] in this case. But also, the definition of "value" needs to be further defined and mapped to the enterprise data under governance.   
+
+3. For a deeper scientific process, terms like [[stochastic process]], [[latent variable]] or [[Bayesian statistical inference]] are also critical terms in the [[ubiquitous language]].  
+
+4. Last but not least, we think of the domain of technology and architecture as a business domain as well. From that perspective we use a well defined [[ubiquitous language]] to constrain the micro-architecture of the code with rules like 
+
+> "Domain objects should be free of presentation logic"
+> "Application controllers must only reference services, domain objects, business rules and exceptions"
+
+If you are still not convinced this can make or break the project then please listen to Eric Evans himself.
+
+![DDD Contracts](img/DDD_09.png)
+
+
+### Tags
+ * [[webpage]]
+ 
