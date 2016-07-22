@@ -11,8 +11,8 @@
     * [[Domain Driven Design]]
     * [[Behavior Driven Development]]
     * [[Scaled Agile Framework]]
-    * [[Literate programming]]
     * [[Lean Manufacturing]]
+    * [[Literate programming]]
  
  * Applying best technologies and computer science : 
     * [[Functional programming]]
@@ -23,8 +23,7 @@
     * [[DevOps infrastructure viirtualization and automation]]
     * [[Bayesian statistical inference]]
     * [[Big data processing engine technologies]]
-    * etc
- 
+    
  * Improving things substantially 
     * Existing code
     * Architectures 
@@ -41,16 +40,16 @@
     
  * Working with like-minded people, clients or partners
  
- * Learning a lot!
+ * Learning a lot, every day
 
 ##  Pages
 
-[[Approach to management consulting]]
-[[Approach to software development lifecycle]]
-[[Approach to solution architecture]]
-[[Approach to building and execution]]
+1. [[Approach to management consulting]]
+2. [[Approach to software development lifecycle]]
+3. [[Approach to solution architecture]]
+4. [[Approach to building and execution]]
 
 
 ## Blogs
 
-[[Domain-Driven-Design-How-To]]
+1. [[Domain-Driven-Design-How-To]]
