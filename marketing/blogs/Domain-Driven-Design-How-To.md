@@ -46,6 +46,8 @@ The "virtuous cycle" Eric is talking about means
 
 ### How 
 
+#### Using wikis for structuring domain and project knowledge 
+ 
 In most complex projects we use professional wikis to capture structured project/product knowledge.
 We setup the wiki from the start and practice the language as it evolves. 
 
@@ -62,7 +64,16 @@ and, of course, people.
 
 *Note*: Of particularly high value for big data analytics projects is proper [[big data governance]] practice and putting the domain vocabulary at the basis of all work makes data governance possible. 
  
-Another key practice is the use of [[literate programming]] to combine domain knowledge and code.
+#### Using [[literate programming]] to combine domain knowledge and code 
+
+Another key practice is the use of [[literate programming]].
+The original motivation was set by [Donald Knuth](https://en.wikipedia.org/wiki/Donald_Knuth), computer scientist, mathematician, and professor emeritus at Stanford University.
+
+> Let us change our traditional attitude to the construction of programs: Instead of imagining that our main task is to instruct a computer what to do, let us concentrate rather on explaining to human beings what we want a computer to do.
+source: http://www.literateprogramming.com/
+
+Looking through the lens of [[Domain Driven Design]], [[literate programming]] provides us the means to link code with domain knowledge.
+This significantly improves the design of code and reduces the need to re-document domain knowledge in multiple places because it is possible now to interlink.  
 
 ### Tags
  * [[blogpost]] 
