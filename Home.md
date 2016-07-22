@@ -2,11 +2,45 @@
 
 ## What motivates our work
 
- * Giving our clients a sustainable edge through deep insights, intelligent decisions and fine engineering 
- * Applying best practices, methodologies and technologies to complex business domains 
- * Improving things: existing code, processes, knowledge
- * Cutting waste in all it's forms: mismanaged expectations, inefficient communication, misleading planning, bloated code, paper architecture
- * Working with like-minded people, clients or partners 
+ * Giving our clients a sustainable edge through 
+    * Deep insights from experiences & research
+    * Intelligent decisions and 
+    * Fine engineering
+    
+ * Applying best practices and methodologies to complex business domains
+    * [[Domain Driven Design]]
+    * [[Behavior Driven Development]]
+    * [[Scaled Agile Framework]]
+    * [[Literate programming]]
+    * [[Lean Manufacturing]]
+ 
+ * Applying best technologies and computer science : 
+    * [[functional programming]]
+    * [[Distributed application architectures]]
+    * [[Distributed machine learning]]
+    * [[DSL design]]
+    * [[Streaming data processing]]
+    * [[DevOps infrastructure viirtualization and automation]]
+    * [[Bayesian statistical inference]]
+    * [[Big data processing engine technologies]]
+    * etc
+ 
+ * Improving things substantially 
+    * Existing code
+    * Architectures 
+    * Algorithms
+    * Processes
+    * Knowledge
+        
+ * Cutting waste in all it's forms
+    * Mismanaged expectations
+    * Inefficient communication
+    * Misleading planning
+    * Bloated code
+    * Paper architecture
+    
+ * Working with like-minded people, clients or partners
+ 
  * Learning a lot!
 
 ##  Pages
