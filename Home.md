@@ -15,7 +15,7 @@
     * [[Lean Manufacturing]]
  
  * Applying best technologies and computer science : 
-    * [[functional programming]]
+    * [[Functional programming]]
     * [[Distributed application architectures]]
     * [[Distributed machine learning]]
     * [[DSL design]]
