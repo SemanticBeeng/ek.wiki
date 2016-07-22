@@ -23,6 +23,7 @@ A few finer points
 4. Last but not least, we think of the domain of technology and architecture as a business domain as well. From that perspective we use a well defined [[ubiquitous language]] to constrain the micro-architecture of the code with rules like 
 
 > "Domain objects should be free of presentation logic"
+
 or
 > "Application controllers must only reference services, domain objects, business rules and exceptions"
 
