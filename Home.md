@@ -56,3 +56,20 @@
 ## Blogs
 
 1. [[Domain-Driven-Design-How-To]]
+
+## Product & service offerings 
+
+@todo All tagged [[service offering]]
+
+##  Engagement use cases & models 
+
+ * Application renovation / migration / porting to a new language, platform or better technology
+     *Note* The sought improvements may be improvement, functional, architectural or technical
+ 
+ * Application performance (this usually requires a full architecture assessment)
+ 
+ * Solution Architecture Consulting
+ 
+ * Project Management Consulting
+ 
+ 
