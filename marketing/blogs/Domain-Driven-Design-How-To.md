@@ -75,5 +75,10 @@ source: http://www.literateprogramming.com/
 Looking through the lens of [[Domain Driven Design]], [[literate programming]] provides us the means to link code with domain knowledge.
 This significantly improves the design of code and reduces the need to re-document domain knowledge in multiple places because it is possible now to interlink.  
 
+##### Examples of using [[literate programming]]
+ * [Write An R Package Using Literate Programming Techniques](http://yihui.name/rlp/) for how to use Knittr to create well documented, [reproducible research](https://www.coursera.org/learn/reproducible-research) 
+ * [Blog on Tut, the Markdown based documentation tool for Scala](http://underscore.io/blog/posts/2015/12/18/tut.html)
+ * [Our way of studying & teaching category theory in Scala](https://github.com/SemanticBeeng/fpinscalabe/blob/master/src/main/scala/org/fp/studies/apply/operators/custom/package.scala#L94-L104)
+
 ### Tags
  * [[blogpost]] 
