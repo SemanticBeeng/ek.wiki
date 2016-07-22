@@ -23,7 +23,7 @@
     * [[Distributed machine learning]]
     * [[DSL design]]
     * [[Streaming data processing]]
-    * [[DevOps infrastructure viirtualization and automation]]
+    * [[DevOps infrastructure virtualization and automation]]
     * [[Bayesian statistical inference]]
     * [[Big data processing engine technologies]]
     
