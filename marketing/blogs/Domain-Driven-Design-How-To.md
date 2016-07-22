@@ -25,7 +25,7 @@ A few finer points
 > "Domain objects should be free of presentation logic"
 
 or
-> "Application controllers must only reference services, domain objects, business rules and exceptions"
+> "Application controllers must only reference services, domain objects, business rules and business exceptions"
 
 ### How much and the benefits
 
