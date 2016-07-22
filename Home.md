@@ -13,6 +13,9 @@
     * [[Scaled Agile Framework]]
     * [[Lean Manufacturing]]
     * [[Literate programming]]
+    * [[Knowledge centric organization]] 
+    *Note* How can this miss in the "Knowledge Era"? 
+    How can an organization learn from big data unless they are a [[Knowledge centric organization]] first?  
  
  * Applying best technologies and computer science : 
     * [[Functional programming]]
@@ -31,7 +34,7 @@
     * Processes
     * Knowledge
         
- * Cutting waste in all it's forms
+ * Cutting waste in all its forms
     * Mismanaged expectations
     * Inefficient communication
     * Misleading planning
