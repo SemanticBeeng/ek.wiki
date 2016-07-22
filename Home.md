@@ -72,4 +72,10 @@
  
  * Project Management Consulting
  
+ * Affiliate for vendors that sell powerful technologies and need a consulting/business arm.
+ 
+ * Extend software development teams with specific expertise : for example, "data science"  
+ This enables the respective clients to take on projects otherwise not accessible.
+ 
+ 
  
