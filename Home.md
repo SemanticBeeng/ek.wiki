@@ -1,5 +1,12 @@
 # Explicit Knowledge Wiki
 
+## Main page
+
+  Semantic : beyond the technical and into meaning of business domains & data of many shapes and sizes 
+  Bee : gathering & sharing knowledge, data, best practices and research
+  (Software) Engineering : consulting, solutioning, architecting, building and rennovating full-stack, multi-language, distributed, multi-platform software 
+
+
 ## What motivates our work
 
  * Giving our clients a sustainable edge through 
