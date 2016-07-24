@@ -65,6 +65,7 @@
 ## Blogs
 
 1. [[Domain-Driven-Design-How-To]]
+2. [[Tackling Complexity How To]]
 
 ## Product & service offerings 
 

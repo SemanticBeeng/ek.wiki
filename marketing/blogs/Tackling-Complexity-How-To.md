@@ -67,6 +67,8 @@ The decay so common in large code bases has at least two major components
  * entropy from improper weaving of business logic and technology 
 
 @todo
+http://andyshora.com/full-stack-developers.html
+https://synergo.atlassian.net/wiki/pages/viewpage.action?pageId=37355717
 
 ### Tags
  * [[blogpost]] 
