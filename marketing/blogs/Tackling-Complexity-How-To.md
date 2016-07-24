@@ -54,8 +54,10 @@ We like to think of scientific code as being another form of "business logic": u
 A good example is [[reactive machine learning]]: a way to combine [[machine learning]] and [[reactive programming]] for a flexible integration between [[machine learning]] and complex application architecture.  
 
 #### 04. Tackling complexity of large code bases  
- 
-For every large enterprise carries with them existing systems that need to be maintained, improved and integrated with.
+
+I left this kind of complexity last in the list but many times this ends up being first on the pain list because the other complexities above have not been properly addressed.
+
+Every large enterprise carries with them existing systems that need to be maintained, improved and integrated with.
 
 I have worked and analyzed and improved large code bases in finance [[President's Choice Financial]], pharmaceutical [[Shoppers Drugmart]] and [[Pharmatrust]] and airline industry [[Aeroplan dot com]]. 
 
