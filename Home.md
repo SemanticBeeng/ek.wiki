@@ -10,21 +10,21 @@
 ## What motivates our work
 
  * Giving our clients a sustainable edge through 
-    * Deep insights from experiences & research
-    * Intelligent decisions and 
-    * Fine engineering
+    * Deep insights from experience & research
+    * Intelligent decisions and
+    * Fine software engineering
     
  * Applying best practices and methodologies to complex business domains
-    * [[Domain Driven Design]]
-    * [[Behavior Driven Development]]
-    * [[Scaled Agile Framework]]
-    * [[Lean Manufacturing]]
-    * [[Literate programming]]
-    * [[Knowledge centric organization]] 
+    * [[Domain Driven Design]] to control domain complexity
+    * [[Behavior Driven Development]] to control code complexity
+    * [[Scaled Agile Framework]] to keep the SDLC agile while structured and business focused
+    * [[Lean Manufacturing]] to reduce waste
+    * [[Literate programming]]to increase the quality and lifetime of code many times over
+    * [[Knowledge centric organization]] to gather, share and leverage the abundance of knowledge available   
     *Note* How can this miss in the "Knowledge Era"? 
     How can an organization learn from big data unless they are a [[Knowledge centric organization]] first?  
  
- * Applying best technologies and computer science : 
+ * Applying best technologies and computer science  
     * [[Functional programming]]
     * [[Distributed application architectures]]
     * [[Distributed machine learning]]
