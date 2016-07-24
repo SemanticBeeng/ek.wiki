@@ -48,7 +48,9 @@
     * Bloated code
     * Paper architecture
     
- * Working with like-minded people, clients or partners
+ * Working with like-minded people
+    * clients determined to have problems solved, especially the ones who are and understand what it takes
+    * partners who know collaboration is far more beneficial than competition given all the real problems out there that need solutions 
  
  * Learning a lot, every day
 
