@@ -7,3 +7,5 @@ Map Semigroup
 ##### Image
 ![Image](http://drive.google.com/uc?export=view&id=0B98U33EAKWtyakVFQ2lVSFRoLXc)
 
+##### Tags
+ * [[codebookmark]]
