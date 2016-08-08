@@ -87,5 +87,5 @@
  * Extend software development teams with specific expertise : for example, "data science"  
  This enables the respective clients to take on projects otherwise not accessible.
  
- 
- 
+ ## Code Bookmarks
+ * [[(codebookmark) MapSemigroup]]
